@@ -1,0 +1,60 @@
+# Hooks for the Python package, Markdown and YAML (prettier). The Julia code is not formatted by a hook.
+# Locally, hooks fix what they can: `pre-commit install` once, then commit as usual.
+# CI runs the same hooks check-only: `pre-commit run --all-files --hook-stage manual`.
+default_stages: [pre-commit, manual]
+# bench/: benchmark scripts run on our own machines, not linted.
+exclude: ^bench/
+
+repos:
+  - repo: https://github.com/pre-commit/pre-commit-hooks
+    rev: 3e8a8703264a2f4a69428a0aa4dcb512790b2c8c # frozen: v6.0.0
+    hooks:
+      - id: check-added-large-files
+        args: [--maxkb=1024]
+      - id: check-case-conflict
+      - id: check-yaml
+      - id: check-toml
+      - id: check-json
+      - id: check-merge-conflict
+      - id: name-tests-test
+        args: [--pytest-test-first]
+        files: ^python/tests/
+      - id: end-of-file-fixer
+      - id: trailing-whitespace
+
+  - repo: https://github.com/abravalheri/validate-pyproject
+    rev: 82d21874c3242e4dc27bb47641c996902ef64eef # frozen: v0.27
+    hooks:
+      - id: validate-pyproject
+
+  - repo: https://github.com/astral-sh/ruff-pre-commit
+    rev: 25bcf95026b96e2dd3c0aec3090c3d6ef6ca2e6c # frozen: v0.17.3
+    hooks:
+      - id: ruff-check
+        name: ruff-check (fix)
+        args: [--fix]
+        stages: [pre-commit]
+      - id: ruff-format
+        name: ruff-format (write)
+        stages: [pre-commit]
+      - id: ruff-check
+        name: ruff-check (ci)
+        args: [--output-format=github]
+        stages: [manual]
+      - id: ruff-format
+        name: ruff-format (ci)
+        args: [--check, --diff]
+        stages: [manual]
+
+  - repo: https://github.com/codespell-project/codespell
+    rev: 57b21406f092110c18776e39b0bda50d37c945c8 # frozen: v2.4.3
+    hooks:
+      - id: codespell
+        additional_dependencies: [tomli]
+        args: [--ignore-words-list=thirdparty]
+
+  - repo: https://github.com/pre-commit/mirrors-prettier
+    rev: "v3.0.3"
+    hooks:
+      - id: prettier
+        exclude: ^bench/site/

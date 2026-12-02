@@ -1,0 +1,45 @@
+[project]
+name = "pomdp-solvers"
+dynamic = ["version"]
+description = "POMDPSolvers.jl from Python, without Julia: SARSOP, HSVI2, POMCP, DESPOT and VOPP in a compiled library"
+readme = "README.md"
+license = "Apache-2.0"
+license-files = ["LICENSE"]
+authors = [{ name = "Johanni Brea" }]
+requires-python = ">=3.11"
+dependencies = ["numpy"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Operating System :: POSIX :: Linux",
+    "Operating System :: MacOS",
+    "Operating System :: Microsoft :: Windows",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+
+[project.urls]
+Repository = "https://github.com/jbrea/POMDPSolvers.jl"
+
+[project.optional-dependencies]
+test = ["pytest"]
+
+[build-system]
+requires = ["hatchling>=1.26"]
+build-backend = "hatchling.build"
+
+[tool.hatch.version]
+path = "src/pomdp_solvers/__init__.py"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/pomdp_solvers"]
+
+[tool.hatch.build.targets.wheel.hooks.custom]
+
+[tool.hatch.build.targets.sdist]
+exclude = ["src/pomdp_solvers/_bundle"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]

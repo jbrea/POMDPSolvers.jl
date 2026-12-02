@@ -1,0 +1,9 @@
+[deps]
+Documenter = "e30172f5-a6a5-5a46-863b-614d45cd2de4"
+POMDPSolvers = "bc276405-6612-4831-be10-480b61af861f"
+
+[sources]
+POMDPSolvers = {path = ".."}
+
+[compat]
+Documenter = "1"

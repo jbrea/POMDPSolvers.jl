@@ -1,0 +1,47 @@
+POMDPSolvers.jl
+Copyright 2026 Johanni Brea
+
+Licensed under the Apache License, Version 2.0 (see LICENSE).
+
+The SARSOP solver (src/sarsop.jl) follows NativeSARSOP.jl
+(https://github.com/JuliaPOMDP/NativeSARSOP.jl), which is distributed under the MIT License:
+
+    Copyright (c) 2022 qhho
+
+    Permission is hereby granted, free of charge, to any person obtaining a copy of this
+    software and associated documentation files (the "Software"), to deal in the Software
+    without restriction, including without limitation the rights to use, copy, modify, merge,
+    publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons
+    to whom the Software is furnished to do so, subject to the following conditions:
+
+    The above copyright notice and this permission notice shall be included in all copies or
+    substantial portions of the Software.
+
+    THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED,
+    INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR
+    PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE
+    FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR
+    OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
+    DEALINGS IN THE SOFTWARE.
+
+The DESPOT planner follows the structure of ARDESPOT.jl (https://github.com/JuliaPOMDP/ARDESPOT.jl,
+MIT License, Copyright (c) 2017 Zachary Sunberg).
+
+The algorithms are those of:
+- SARSOP: H. Kurniawati, D. Hsu and W. S. Lee, "SARSOP: Efficient point-based POMDP planning by
+  approximating optimally reachable belief spaces", RSS 2008.
+- HSVI2: T. Smith and R. Simmons, "Point-based POMDP algorithms: improved analysis and
+  implementation", UAI 2005.
+- POMCP: D. Silver and J. Veness, "Monte-Carlo planning in large POMDPs", NeurIPS 2010.
+- DESPOT: N. Ye, A. Somani, D. Hsu and W. S. Lee, "DESPOT: Online POMDP planning with
+  regularization", JAIR 58, 2017.
+- VOPP: M. Hoerger, M. Sudrajat and H. Kurniawati, "Vectorized online POMDP planning", ICRA 2026.
+
+The test problems in test/problems (Tiger, Tag, Hallway, Hallway2) are from Anthony Cassandra's
+POMDP collection (https://www.pomdp.org/examples/), converted to padded lists.
+
+The prebuilt libraries (the Python wheels) bundle the Julia runtime and the libraries it loads, as
+Julia's own binary distributions do: Julia (MIT License), OpenBLAS (BSD), SuiteSparse (mixed,
+including LGPL and GPL parts), GMP and MPFR (LGPL), PCRE2 (BSD), libuv (MIT), zlib, zstd, and the
+GCC runtime libraries (GPL with the GCC Runtime Library Exception). Their licences:
+https://github.com/JuliaLang/julia/blob/master/THIRDPARTY.md and the projects' own sites.
