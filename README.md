@@ -13,9 +13,12 @@ Status: 0.1, research code; the interfaces may still change.
 
 ## Python, without Julia
 
-Wheels for Linux (x86_64, aarch64; glibc 2.28 or newer), macOS (Apple silicon, Intel) and Windows
-(x86_64), one per platform for every Python version from 3.11, are attached to each
-[release](https://github.com/jbrea/POMDPSolvers.jl/releases).
+Wheels for Linux (x86_64, aarch64), macOS 11 or newer (Apple silicon, Intel) and Windows (x86_64),
+one per platform for every Python version from 3.11, are attached to each
+[release](https://github.com/jbrea/POMDPSolvers.jl/releases). To use them in a project, list them
+in its `pyproject.toml` with the platform each is for, and run `uv sync`; the
+[installation instructions](https://jbrea.github.io/POMDPSolvers.jl/dev/python/#Installation) have the
+lines to copy.
 
 ```python
 import numpy as np

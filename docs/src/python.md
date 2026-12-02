@@ -1,11 +1,54 @@
 # Python
 
-The Python package `pomdp-solvers` (in `python/`) calls the compiled library through `ctypes`. Its
-wheels hold the library and the Julia runtime it needs, for Linux (x86_64, aarch64; glibc 2.28
-or newer), macOS (arm64, x86_64) and Windows (x86_64); one wheel per platform serves every Python 3
-version from 3.11.
+The Python package `pomdp-solvers` (in `python/`) calls the compiled library through `ctypes`.
 
-The wheels are attached to each [release](https://github.com/jbrea/POMDPSolvers.jl/releases).
+## Installation
+
+The wheels of each [release](https://github.com/jbrea/POMDPSolvers.jl/releases) hold the
+compiled library and the Julia runtime it needs, so no Julia installation is needed. There is one
+wheel per platform, for every Python version from 3.11:
+
+| platform                            | wheel                                                     |
+| ----------------------------------- | --------------------------------------------------------- |
+| Linux x86_64 (glibc 2.17 or newer)  | `pomdp_solvers-0.1.0-py3-none-manylinux_2_17_x86_64.whl`  |
+| Linux aarch64 (glibc 2.18 or newer) | `pomdp_solvers-0.1.0-py3-none-manylinux_2_18_aarch64.whl` |
+| macOS 11 or newer, Apple silicon    | `pomdp_solvers-0.1.0-py3-none-macosx_11_0_arm64.whl`      |
+| macOS 11 or newer, Intel            | `pomdp_solvers-0.1.0-py3-none-macosx_11_0_x86_64.whl`     |
+| Windows x86_64                      | `pomdp_solvers-0.1.0-py3-none-win_amd64.whl`              |
+
+### In a project
+
+List the wheels in the project's `pyproject.toml`, each with the platform it is for; the package
+manager installs the one that fits (and a lock file records all five):
+
+```toml
+[project]
+dependencies = [
+    "pomdp-solvers @ https://github.com/jbrea/POMDPSolvers.jl/releases/download/v0.1.0/pomdp_solvers-0.1.0-py3-none-manylinux_2_17_x86_64.whl ; sys_platform == 'linux' and platform_machine == 'x86_64'",
+    "pomdp-solvers @ https://github.com/jbrea/POMDPSolvers.jl/releases/download/v0.1.0/pomdp_solvers-0.1.0-py3-none-manylinux_2_18_aarch64.whl ; sys_platform == 'linux' and platform_machine == 'aarch64'",
+    "pomdp-solvers @ https://github.com/jbrea/POMDPSolvers.jl/releases/download/v0.1.0/pomdp_solvers-0.1.0-py3-none-macosx_11_0_arm64.whl ; sys_platform == 'darwin' and platform_machine == 'arm64'",
+    "pomdp-solvers @ https://github.com/jbrea/POMDPSolvers.jl/releases/download/v0.1.0/pomdp_solvers-0.1.0-py3-none-macosx_11_0_x86_64.whl ; sys_platform == 'darwin' and platform_machine == 'x86_64'",
+    "pomdp-solvers @ https://github.com/jbrea/POMDPSolvers.jl/releases/download/v0.1.0/pomdp_solvers-0.1.0-py3-none-win_amd64.whl ; sys_platform == 'win32'",
+]
+```
+
+then `uv sync` (or `uv lock`). These are standard dependency specifiers (PEP 508), which other
+tools that read `pyproject.toml` accept as well; the recipe is tested with uv.
+
+### In an existing environment
+
+With the wheel for your platform from the table:
+
+```sh
+uv pip install https://github.com/jbrea/POMDPSolvers.jl/releases/download/v0.1.0/pomdp_solvers-0.1.0-py3-none-manylinux_2_17_x86_64.whl
+```
+
+### From a checkout
+
+Build the library (see the README), then `uv run --project python ...` uses the package in
+`python/` with the library in `build/bundle`, or set `$POMDP_SOLVERS_LIB` to a library file.
+
+## Usage
 
 ```python
 import numpy as np
