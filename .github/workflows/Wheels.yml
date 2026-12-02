@@ -40,6 +40,8 @@ concurrency:
 env:
   JULIA_VERSION: "1.13"
   JULIAC_VERSION: "0.3.12"
+  # the oldest macOS the compiled library supports (the runners' own version otherwise)
+  MACOSX_DEPLOYMENT_TARGET: "11.0"
 
 jobs:
   build:
