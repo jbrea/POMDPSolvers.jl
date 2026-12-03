@@ -1,0 +1,9 @@
+{
+  "CPU": "Intel(R) Core(TM) i9-10900X CPU @ 3.70GHz",
+  "OS": "Linux-5.15.0-102-generic-x86_64-with-glibc2.31",
+  "POMDPSolvers.jl": "a78b704",
+  "APPL (sarsop)": "d914110",
+  "ZMDP": "d07d4f9",
+  "DESPOT": "37a3e21",
+  "date": "2026-12-02"
+}

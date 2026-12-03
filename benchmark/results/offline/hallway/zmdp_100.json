@@ -1,0 +1,14 @@
+{
+  "problem": "hallway",
+  "solver": "ZMDP HSVI2",
+  "budget": 100.0,
+  "seconds": 100.64432914200006,
+  "lower": 0.9283,
+  "upper": 1.1988,
+  "alphas": 1134,
+  "policy": "zmdp_100.npz",
+  "mean": 1.0220509568746448,
+  "se": 0.014977578371747345,
+  "eval_steps": 135,
+  "eval_episodes": 1000
+}

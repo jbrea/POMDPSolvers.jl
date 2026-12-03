@@ -1,0 +1,10 @@
+{
+  "problem": "tag",
+  "planner": "DESPOT C++ POMCP",
+  "seconds_per_step": 0.01,
+  "episodes": 200,
+  "steps": 90,
+  "mean": -15.0454,
+  "se": 0.463013,
+  "wall": 193.65332764800405
+}

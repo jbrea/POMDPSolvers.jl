@@ -1,0 +1,11 @@
+{
+  "episodes": 200,
+  "mean": -5.895706270924613,
+  "planner": "POMDPSolvers.jl DESPOT",
+  "problem": "tag",
+  "se": 0.41880039652255224,
+  "seconds_per_step": 0.01,
+  "setup": 10.064164088,
+  "steps": 90,
+  "wall": 39.126346681
+}

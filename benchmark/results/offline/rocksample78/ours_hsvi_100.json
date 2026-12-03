@@ -1,0 +1,16 @@
+{
+  "alphas": 7245,
+  "budget": 100.0,
+  "lower": 21.383785056881607,
+  "policy": "ours_hsvi_100.npz",
+  "problem": "rocksample78",
+  "seconds": 100.79942107200623,
+  "solver": "POMDPSolvers.jl HSVI",
+  "stop": "max_time",
+  "trials": 634,
+  "upper": 24.55858483469055,
+  "mean": 21.503742683597075,
+  "se": 0.2003540999425473,
+  "eval_steps": 135,
+  "eval_episodes": 1000
+}

@@ -1,0 +1,10 @@
+{
+  "episodes": 200,
+  "mean": 0.33878053876677305,
+  "planner": "BasicPOMCP",
+  "problem": "hallway2",
+  "se": 0.027253259453384013,
+  "seconds_per_step": 0.1,
+  "steps": 90,
+  "wall": 2495.2310440540314
+}

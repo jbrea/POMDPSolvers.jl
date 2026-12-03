@@ -1,0 +1,16 @@
+{
+  "alphas": 5,
+  "budget": 10.0,
+  "lower": 19.37118434906006,
+  "policy": "ours_sarsop_10.npz",
+  "problem": "tiger",
+  "seconds": 0.012262821197509766,
+  "solver": "POMDPSolvers.jl SARSOP",
+  "stop": "precision",
+  "trials": 38,
+  "upper": 19.37195993958656,
+  "mean": 18.74892648029417,
+  "se": 0.9763913333668887,
+  "eval_steps": 135,
+  "eval_episodes": 1000
+}

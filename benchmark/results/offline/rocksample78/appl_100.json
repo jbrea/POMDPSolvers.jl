@@ -1,0 +1,14 @@
+{
+  "problem": "rocksample78",
+  "solver": "APPL SARSOP",
+  "budget": 100.0,
+  "seconds": 123.15384146900033,
+  "lower": 20.4186,
+  "upper": 25.2851,
+  "alphas": 2127,
+  "policy": "appl_100.npz",
+  "mean": 21.21783396929092,
+  "se": 0.1988246532569037,
+  "eval_steps": 135,
+  "eval_episodes": 1000
+}

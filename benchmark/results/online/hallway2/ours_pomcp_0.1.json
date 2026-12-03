@@ -1,0 +1,11 @@
+{
+  "episodes": 200,
+  "mean": 0.41207439095757437,
+  "planner": "POMDPSolvers.jl POMCP",
+  "problem": "hallway2",
+  "se": 0.027283908888134832,
+  "seconds_per_step": 0.1,
+  "setup": 0.075793945,
+  "steps": 90,
+  "wall": 1800.45068501
+}

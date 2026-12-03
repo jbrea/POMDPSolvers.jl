@@ -1,0 +1,10 @@
+{
+  "episodes": 200,
+  "mean": 1.1159559707730446,
+  "planner": "ARDESPOT",
+  "problem": "tiger",
+  "se": 3.0543806189157654,
+  "seconds_per_step": 0.01,
+  "steps": 90,
+  "wall": 957.825042963028
+}

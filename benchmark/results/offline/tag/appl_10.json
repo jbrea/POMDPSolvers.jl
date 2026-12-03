@@ -1,0 +1,14 @@
+{
+  "problem": "tag",
+  "solver": "APPL SARSOP",
+  "budget": 10.0,
+  "seconds": 10.73348789200827,
+  "lower": -6.32769,
+  "upper": -1.40413,
+  "alphas": 1970,
+  "policy": "appl_10.npz",
+  "mean": -6.038100366680461,
+  "se": 0.18727641308331827,
+  "eval_steps": 135,
+  "eval_episodes": 1000
+}

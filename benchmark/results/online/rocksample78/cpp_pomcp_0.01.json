@@ -1,0 +1,10 @@
+{
+  "problem": "rocksample78",
+  "planner": "DESPOT C++ POMCP",
+  "seconds_per_step": 0.01,
+  "episodes": 200,
+  "steps": 90,
+  "mean": 5.81632,
+  "se": 0.343504,
+  "wall": 185.87574925700028
+}

@@ -1,0 +1,14 @@
+{
+  "problem": "tag",
+  "solver": "ZMDP HSVI2",
+  "budget": 10.0,
+  "seconds": 10.130386806005845,
+  "lower": -6.4331,
+  "upper": -1.5255,
+  "alphas": 958,
+  "policy": "zmdp_10.npz",
+  "mean": -5.998066703465921,
+  "se": 0.19194296298290522,
+  "eval_steps": 135,
+  "eval_episodes": 1000
+}

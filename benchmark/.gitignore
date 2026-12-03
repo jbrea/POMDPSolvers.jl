@@ -1,0 +1,7 @@
+external/
+problems/
+results/logs/
+results/**/*.policy
+results/**/*.log
+results/**/*.npz
+__pycache__/

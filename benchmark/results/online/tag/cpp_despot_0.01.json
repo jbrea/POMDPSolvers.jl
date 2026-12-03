@@ -1,0 +1,10 @@
+{
+  "problem": "tag",
+  "planner": "DESPOT C++ DESPOT",
+  "seconds_per_step": 0.01,
+  "episodes": 200,
+  "steps": 90,
+  "mean": -9.28351,
+  "se": 0.432341,
+  "wall": 9397.408309356004
+}

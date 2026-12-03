@@ -1,0 +1,14 @@
+{
+  "problem": "rocksample78",
+  "solver": "ZMDP HSVI2",
+  "budget": 600.0,
+  "seconds": 604.2144977380085,
+  "lower": 21.2055,
+  "upper": 24.1776,
+  "alphas": 7427,
+  "policy": "zmdp_600.npz",
+  "mean": 21.246917136697096,
+  "se": 0.2030966219256934,
+  "eval_steps": 135,
+  "eval_episodes": 1000
+}

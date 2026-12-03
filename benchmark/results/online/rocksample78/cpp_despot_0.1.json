@@ -1,0 +1,10 @@
+{
+  "problem": "rocksample78",
+  "planner": "DESPOT C++ DESPOT",
+  "seconds_per_step": 0.1,
+  "episodes": 200,
+  "steps": 90,
+  "mean": 19.1535,
+  "se": 0.454258,
+  "wall": 668.1513222259964
+}

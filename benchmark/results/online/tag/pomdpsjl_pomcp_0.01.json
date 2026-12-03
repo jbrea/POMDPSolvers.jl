@@ -1,0 +1,10 @@
+{
+  "episodes": 200,
+  "mean": -13.868522075981053,
+  "planner": "BasicPOMCP",
+  "problem": "tag",
+  "se": 0.48479931652319946,
+  "seconds_per_step": 0.01,
+  "steps": 90,
+  "wall": 309.7624559402466
+}

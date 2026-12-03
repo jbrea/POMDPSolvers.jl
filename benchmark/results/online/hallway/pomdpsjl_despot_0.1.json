@@ -1,0 +1,10 @@
+{
+  "episodes": 200,
+  "mean": 0.5067631569827903,
+  "planner": "ARDESPOT",
+  "problem": "hallway",
+  "se": 0.025545170522520557,
+  "seconds_per_step": 0.1,
+  "steps": 90,
+  "wall": 2819.33704996109
+}

@@ -1,0 +1,10 @@
+{
+  "problem": "hallway",
+  "planner": "DESPOT C++ DESPOT",
+  "seconds_per_step": 0.1,
+  "episodes": 200,
+  "steps": 90,
+  "mean": 1.01972,
+  "se": 0.0330776,
+  "wall": 1608.9261434279906
+}

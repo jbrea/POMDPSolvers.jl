@@ -1,0 +1,16 @@
+[deps]
+ARDESPOT = "d96c9ae4-3372-47d5-8a88-316ae77be8cf"
+BasicPOMCP = "d721219e-3fc6-5570-a8ef-e5402f47c49e"
+JSON = "682c06a0-de6a-54ab-a142-c8b1cf79cde6"
+NPZ = "15e1cf62-19b3-5cfa-8e77-841668bca605"
+NativeSARSOP = "a07c76ea-660d-4c9a-8028-2e6dbd212cb8"
+POMDPTools = "7588e00f-9cae-40de-98dc-e0c70c48cdd7"
+POMDPs = "a93abf59-7444-517b-a68a-c42f96afdd7d"
+
+[compat]
+ARDESPOT = "=0.3.8"
+BasicPOMCP = "=0.3.12"
+NativeSARSOP = "=0.1.4"
+POMDPTools = "=1.1.0"
+POMDPs = "=1.0.0"
+julia = "1.12"

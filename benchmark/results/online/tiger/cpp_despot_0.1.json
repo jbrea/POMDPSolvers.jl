@@ -1,0 +1,10 @@
+{
+  "problem": "tiger",
+  "planner": "DESPOT C++ DESPOT",
+  "seconds_per_step": 0.1,
+  "episodes": 200,
+  "steps": 90,
+  "mean": 16.6985,
+  "se": 1.19409,
+  "wall": 1803.2908360250003
+}

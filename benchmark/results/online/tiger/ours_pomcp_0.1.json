@@ -1,0 +1,11 @@
+{
+  "episodes": 200,
+  "mean": -19.802232705806784,
+  "planner": "POMDPSolvers.jl POMCP",
+  "problem": "tiger",
+  "se": 0.0,
+  "seconds_per_step": 0.1,
+  "setup": 3.9799e-5,
+  "steps": 90,
+  "wall": 1800.138886119
+}

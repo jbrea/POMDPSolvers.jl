@@ -1,0 +1,14 @@
+{
+  "problem": "hallway2",
+  "solver": "APPL SARSOP",
+  "budget": 100.0,
+  "seconds": 100.9698477639904,
+  "lower": 0.364018,
+  "upper": 0.903202,
+  "alphas": 199,
+  "policy": "appl_100.npz",
+  "mean": 0.5085339592078387,
+  "se": 0.013108371179076907,
+  "eval_steps": 135,
+  "eval_episodes": 1000
+}

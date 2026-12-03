@@ -1,0 +1,10 @@
+{
+  "episodes": 200,
+  "mean": 4.5870653289332015,
+  "planner": "BasicPOMCP",
+  "problem": "rocksample78",
+  "se": 0.3042263253987542,
+  "seconds_per_step": 0.1,
+  "steps": 90,
+  "wall": 2042.2229220867157
+}

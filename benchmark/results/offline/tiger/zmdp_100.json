@@ -1,0 +1,14 @@
+{
+  "problem": "tiger",
+  "solver": "ZMDP HSVI2",
+  "budget": 100.0,
+  "seconds": 0.005331288994057104,
+  "lower": 19.371,
+  "upper": 19.372,
+  "alphas": 5,
+  "policy": "zmdp_100.npz",
+  "mean": 18.74892648029417,
+  "se": 0.9763913333668887,
+  "eval_steps": 135,
+  "eval_episodes": 1000
+}

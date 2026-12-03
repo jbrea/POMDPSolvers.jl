@@ -1,0 +1,10 @@
+{
+  "episodes": 200,
+  "mean": 4.461006938712859,
+  "planner": "ARDESPOT",
+  "problem": "rocksample78",
+  "se": 0.3636337190366104,
+  "seconds_per_step": 0.1,
+  "steps": 90,
+  "wall": 3609.5239391326904
+}

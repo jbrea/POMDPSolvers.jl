@@ -1,0 +1,14 @@
+{
+  "problem": "tiger",
+  "solver": "APPL SARSOP",
+  "budget": 100.0,
+  "seconds": 0.005833840987179428,
+  "lower": 19.3711,
+  "upper": 19.3721,
+  "alphas": 5,
+  "policy": "appl_100.npz",
+  "mean": 18.74892648029417,
+  "se": 0.9763913333668887,
+  "eval_steps": 135,
+  "eval_episodes": 1000
+}

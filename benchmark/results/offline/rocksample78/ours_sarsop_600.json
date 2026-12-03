@@ -1,0 +1,16 @@
+{
+  "alphas": 9204,
+  "budget": 600.0,
+  "lower": 21.563249001279473,
+  "policy": "ours_sarsop_600.npz",
+  "problem": "rocksample78",
+  "seconds": 617.324346780777,
+  "solver": "POMDPSolvers.jl SARSOP",
+  "stop": "max_time",
+  "trials": 2702,
+  "upper": 23.699203001299203,
+  "mean": 21.54806883998441,
+  "se": 0.19974005758097643,
+  "eval_steps": 135,
+  "eval_episodes": 1000
+}

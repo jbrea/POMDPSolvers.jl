@@ -1,0 +1,10 @@
+{
+  "problem": "tiger",
+  "planner": "DESPOT C++ POMCP",
+  "seconds_per_step": 0.01,
+  "episodes": 200,
+  "steps": 90,
+  "mean": -254.735,
+  "se": 8.70174,
+  "wall": 193.1956109849998
+}

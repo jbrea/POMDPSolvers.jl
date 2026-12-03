@@ -1,0 +1,10 @@
+{
+  "problem": "hallway2",
+  "planner": "DESPOT C++ POMCP",
+  "seconds_per_step": 0.01,
+  "episodes": 200,
+  "steps": 90,
+  "mean": 0.2585,
+  "se": 0.0240989,
+  "wall": 196.1894906630041
+}

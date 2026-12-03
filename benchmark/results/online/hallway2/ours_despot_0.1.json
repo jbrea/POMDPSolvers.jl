@@ -1,0 +1,11 @@
+{
+  "episodes": 200,
+  "mean": 0.5048739325866524,
+  "planner": "POMDPSolvers.jl DESPOT",
+  "problem": "hallway2",
+  "se": 0.025036537106729227,
+  "seconds_per_step": 0.1,
+  "setup": 10.108789797,
+  "steps": 90,
+  "wall": 653.720306265
+}

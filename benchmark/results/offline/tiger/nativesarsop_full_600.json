@@ -1,0 +1,17 @@
+{
+  "alphas": 5,
+  "budget": 600.0,
+  "init_seconds": 0.17265105247497559,
+  "iterations": 128,
+  "lower": 19.371368188918964,
+  "policy": "nativesarsop_full_600.npz",
+  "problem": "tiger",
+  "seconds": 0.18916988372802734,
+  "solver": "NativeSARSOP (full initial bounds)",
+  "trace": [[0.18916988372802734, 19.371368188918964, 19.37234818202928, 128]],
+  "upper": 19.37234818202928,
+  "mean": 18.74892648029417,
+  "se": 0.9763913333668887,
+  "eval_steps": 135,
+  "eval_episodes": 1000
+}

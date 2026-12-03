@@ -1,0 +1,16 @@
+{
+  "alphas": 318,
+  "budget": 10.0,
+  "lower": 0.9956022744716406,
+  "policy": "ours_sarsop_10.npz",
+  "problem": "hallway",
+  "seconds": 10.023555040359497,
+  "solver": "POMDPSolvers.jl SARSOP",
+  "stop": "max_time",
+  "trials": 625,
+  "upper": 1.2016207441918711,
+  "mean": 1.026192097415993,
+  "se": 0.014657052943025333,
+  "eval_steps": 135,
+  "eval_episodes": 1000
+}
